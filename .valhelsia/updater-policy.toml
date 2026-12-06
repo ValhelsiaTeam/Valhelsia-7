@@ -1,0 +1,61 @@
+schema_version = 1
+
+[updates]
+cooldown_hours = 48                   # Skip files published < 48h ago (avoids day-0 hotfix churn)
+allowed_release_types = ["release"]   # "release" | "beta" | "alpha"
+neoforge_policy = "patch"             # "none" | "patch" | "minor"
+ci_modrinth_sha1_fallback = true      # CI download-only fallback via SHA-1 if CF blocks downloadUrl (never alters .pw.toml)
+
+# Example per-mod override:
+# [updates.overrides.create]
+# allowed_release_types = ["release", "beta"]
+
+# Example policy pin:
+# [updates.pins.some-fragile-mod]
+# reason = "Waiting for KubeJS 1.21 integration refactor"
+# until = "2026-12-31"
+
+# Coupled mod suites: always evaluate, hold back, or bisect as one atomic unit
+[[coupled_groups]]
+name = "create-suite"
+mods = ["create", "flywheel", "create-steam-n-rails", "create-enchantment-industry"]
+
+[[coupled_groups]]
+name = "mekanism-suite"
+mods = ["mekanism", "mekanism-generators", "mekanism-tools"]
+
+[[coupled_groups]]
+name = "moonlight-suite"
+mods = ["moonlight", "supplementaries", "amendments"]
+
+[[coupled_groups]]
+name = "kubejs-suite"
+mods = ["kubejs", "rhino"]
+
+[verification]
+java_version = 21
+memory_mb = 6144
+jvm_args = ["-XX:+UseG1GC", "-XX:+ParallelRefProcEnabled"]
+boot_timeout_sec = 240
+max_bisect_boots = 14
+verify_client = true
+client_memory_mb = 6144
+client_boot_timeout_sec = 300
+client_max_bisect_boots = 6
+fail_on_new_kubejs_errors = true
+fail_on_new_datapack_errors = true
+fail_on_client_class_leak = true
+test_world_url = ""
+
+[ai]
+enabled = true
+provider = "gemini"                   # "gemini" | "openai" | "anthropic"
+triage_model = "gemini-4-hydrogen"
+summary_model = "gemini-4-hydrogen"
+max_triage_attempts = 2
+suggest_kubejs_fixes = true
+
+[pr]
+branch = "auto-update/main"
+base_branch = "main"
+labels = ["automated-update", "needs-testing"]
