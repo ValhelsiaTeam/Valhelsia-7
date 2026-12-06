@@ -588,6 +588,11 @@ hash = "21009cf776e3de7a0ac59d112cd04c1a72565eb3989432b5392c54d7882c1f9a"
 metafile = true
 
 [[files]]
+file = "mods/guideme.pw.toml"
+hash = "62637d9fa6059eee6042ffe48185a94621d4f45e0c3e77397b4e19cbbcbc59fb"
+metafile = true
+
+[[files]]
 file = "mods/huntersreturn.pw.toml"
 hash = "388870c23de13961a4a2a3b534035f1064f7aa6157b6670fc7e874c8af7d87bb"
 metafile = true
