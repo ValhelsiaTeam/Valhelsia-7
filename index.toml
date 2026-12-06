@@ -22,7 +22,7 @@ hash = "62be7e0a7f84ab3c35b4d4bafb890a4951d061eadafde1a10aa3f5d0406db5df"
 
 [[files]]
 file = ".idea/workspace.xml"
-hash = "6cbcab73fbf62287e23de6eb5a2a6b78e00d864d37a95bd549151e5dcec773b0"
+hash = "8623ea8bda27901f3bff15b60fc841a712c25fdd5488c6bcb2732f2e7fe0b298"
 
 [[files]]
 file = ".valhelsia/updater-policy.toml"
@@ -124,7 +124,7 @@ hash = "21a139cef44a3636c65f0579cfcae95886cbd60f5a57ad6d5378817206cdaa13"
 
 [[files]]
 file = "config/fancymenu/config.txt"
-hash = "9f2c3cd67d0bccf8b0b49491d5b9d80517b5a8a63569aa833898284821b7147e"
+hash = "3169ed7c4d2356b91a8a8af479f826b2577a301eb4baf4f9adbe586ce44dbe2d"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -136,11 +136,11 @@ hash = "6252b5e03c2e42b23b4a20ea43e9656442674bb7881d5898a34e60df1ba328fe"
 
 [[files]]
 file = "config/fancymenu/customization/valhelsia-ingame_menu.txt"
-hash = "2c24db7047bfcc9914b1944bb4d80e62fa7ceb17efcb5a699732233cbc6fadf0"
+hash = "4f2e9a88d821ec54522bfce63888bc75837695e579660d12fb4a9d187ec239f4"
 
 [[files]]
 file = "config/fancymenu/customization/valhelsia-main_menu.txt"
-hash = "5d1c55416764381316b8046655f28cdcfa8b2217c4a591b35025aaa14646b1c6"
+hash = "ccf34e5ea41d4b5bdd46f8274463d4276f169d343e5639b3b48032daa9f73030"
 
 [[files]]
 file = "config/fancymenu/customization/valhelsia-skin_menu.txt"
