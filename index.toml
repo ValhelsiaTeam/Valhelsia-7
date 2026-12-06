@@ -260,6 +260,11 @@ hash = "cd0ed0d80f989f2a4de5370076344bb782625814b62dffb4fcab9e7f89aaa2ef"
 metafile = true
 
 [[files]]
+file = "mods/almanac-lib.pw.toml"
+hash = "a812037d5eabf889bdf7d7ef8ea09b681f999e98a076977a2535beaf485f3962"
+metafile = true
+
+[[files]]
 file = "mods/ambient-environment.pw.toml"
 hash = "205c732be07fde64899ed17c4a60e5f18be0f1f4b9ea27a3c65186181551c840"
 metafile = true
@@ -632,6 +637,11 @@ metafile = true
 [[files]]
 file = "mods/melody.pw.toml"
 hash = "6c52f6be470499394777f9a4a148560193a16fb87137f979eafd2199020c9c3c"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "5d445e2ad3f047becc67fec1e8f3bf6fe22ade3a443ec301590d54d0f3b91f3a"
 metafile = true
 
 [[files]]
