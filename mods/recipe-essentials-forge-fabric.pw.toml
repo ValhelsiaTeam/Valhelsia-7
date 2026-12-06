@@ -1,13 +1,13 @@
-name = "Recipe Essentials[Forge/Fabric]"
-filename = "recipeessentials-1.21-3.7.jar"
+name = "Recipe Essentials"
+filename = "recipeessentials-1.21.1-4.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b39bb0f0f217584783284c2c51a8d8d4ef3fc6bf"
+hash = "77c1796d445683b237b7391fe277388cd2ea0ee7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5581401
+file-id = 8463998
 project-id = 907856

@@ -1,13 +1,13 @@
 name = "TrashSlot"
-filename = "trashslot-neoforge-1.21.1-21.1.1.jar"
+filename = "trashslot-neoforge-1.21.1-21.1.11.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f6d53bab7fa71a2efe3159ae28767111d5ad7a7f"
+hash = "7343e4b563feb79122c8373a0d5416182ca436a8"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5623519
+file-id = 8163135
 project-id = 235577

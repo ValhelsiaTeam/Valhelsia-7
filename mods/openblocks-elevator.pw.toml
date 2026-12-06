@@ -1,13 +1,13 @@
 name = "OpenBlocks Elevator"
-filename = "elevatorid-1.21-1.10.1.jar"
+filename = "elevatorid-neoforge-1.21.1-1.11.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c1ae1871e3f577f429b86a6ac367495f29a0ee7d"
+hash = "87a5504efcd51de55cd4215a103cbfcf717fa022"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5431516
+file-id = 6199696
 project-id = 250832

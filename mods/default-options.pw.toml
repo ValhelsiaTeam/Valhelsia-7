@@ -1,13 +1,13 @@
 name = "Default Options"
-filename = "defaultoptions-neoforge-1.21.1-21.1.1.jar"
+filename = "defaultoptions-neoforge-1.21.1-21.1.8.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "7c223605c5ca4d628bac859b12dfa6fef3e4aabf"
+hash = "d682687ec41236092c5206a21e2ed34bdb7f6b79"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5623461
+file-id = 8498229
 project-id = 232131

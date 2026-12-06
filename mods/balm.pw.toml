@@ -1,13 +1,13 @@
-name = "Balm (Forge Edition)"
-filename = "balm-neoforge-1.21.1-21.0.15.jar"
+name = "Balm"
+filename = "balm-neoforge-1.21.1-21.0.68.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "386186cee3bbc72196bd59931276dffb2a781bfb"
+hash = "be8a1146d9d551edb115096c3045711360775fb0"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5623449
+file-id = 10032224
 project-id = 531761

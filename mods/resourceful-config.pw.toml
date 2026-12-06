@@ -1,13 +1,13 @@
 name = "Resourceful Config"
-filename = "resourcefulconfig-neoforge-1.21-3.0.3.jar"
+filename = "resourcefulconfig-neoforge-1.21-3.0.11.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "18fe0f3f8813675c7c4070bc269f945c7a9d93af"
+hash = "6bf2b6ea9c071c00a2abcdc552667fb6f7d21031"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5548748
+file-id = 6467772
 project-id = 714059

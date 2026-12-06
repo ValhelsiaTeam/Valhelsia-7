@@ -1,13 +1,13 @@
 name = "Not Enough Animations"
-filename = "notenoughanimations-neoforge-1.7.4-mc1.21.jar"
+filename = "notenoughanimations-neoforge-1.12.7-mc1.21.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "1630b692487fe0a9b0ea7de05db9e378d2859481"
+hash = "137a878ed276a3dfab2715df1864d14f60bd3237"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5429285
+file-id = 9396193
 project-id = 433760

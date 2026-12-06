@@ -1,13 +1,13 @@
 name = "Creeper Overhaul"
-filename = "Creeperoverhaul-neoforge-1.21-4.0.4.jar"
+filename = "CreeperOverhaul-neoforge-1.21.1-4.0.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c7b7dac00d79fa3f8f6eea5951c2e5b80a31e1d4"
+hash = "5a07cc032df790e7d110ad3dedb7a76253ffd565"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5512249
+file-id = 6051279
 project-id = 561625
