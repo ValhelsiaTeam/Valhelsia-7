@@ -17,20 +17,101 @@ ci_modrinth_sha1_fallback = true      # CI download-only fallback via SHA-1 if C
 
 # Coupled mod suites: always evaluate, hold back, or bisect as one atomic unit
 [[coupled_groups]]
-name = "create-suite"
-mods = ["create", "flywheel", "create-steam-n-rails", "create-enchantment-industry"]
-
-[[coupled_groups]]
 name = "mekanism-suite"
-mods = ["mekanism", "mekanism-generators", "mekanism-tools"]
+mods = ["mekanism", "mekanism-additions", "mekanism-generators", "mekanism-tools"]
 
 [[coupled_groups]]
 name = "moonlight-suite"
-mods = ["moonlight", "supplementaries", "amendments"]
+mods = ["selene", "sawmill"]
 
 [[coupled_groups]]
 name = "kubejs-suite"
 mods = ["kubejs", "rhino"]
+
+[[coupled_groups]]
+name = "ae2-suite"
+mods = ["applied-energistics-2", "guideme", "polymorphic-energistics"]
+
+[[coupled_groups]]
+name = "balm-suite"
+mods = [
+  "balm",
+  "crafting-tweaks",
+  "default-options",
+  "kleeslabs",
+  "netherportalfix",
+  "trashslot",
+  "waystones"
+]
+
+[[coupled_groups]]
+name = "cupboard-suite"
+mods = [
+  "cupboard",
+  "chunk-sending-forge-fabric",
+  "connectivity",
+  "farsight",
+  "fix-gpu-memory-leak",
+  "recipe-essentials-forge-fabric",
+  "smooth-chunk-save",
+  "structure-essentials-forge-fabric"
+]
+
+[[coupled_groups]]
+name = "fancymenu-suite"
+mods = ["fancymenu", "konkrete", "melody"]
+
+[[coupled_groups]]
+name = "glitchfiend-suite"
+mods = ["glitchcore", "terrablender-neoforge", "biomes-o-plenty"]
+
+[[coupled_groups]]
+name = "iceberg-suite"
+mods = ["iceberg", "advancement-plaques", "equipment-compare"]
+
+[[coupled_groups]]
+name = "placebo-suite"
+mods = ["placebo", "fastworkbench", "toast-control"]
+
+[[coupled_groups]]
+name = "resourceful-suite"
+mods = ["resourceful-lib", "resourceful-config", "creeper-overhaul", "enderman-overhaul"]
+
+[[coupled_groups]]
+name = "creativecore-suite"
+mods = ["creativecore", "ambientsounds"]
+
+[[coupled_groups]]
+name = "jei-suite"
+mods = ["jei", "mezzconfig"]
+
+[[coupled_groups]]
+name = "xaero-suite"
+mods = ["xaeros-minimap", "open-parties-and-claims"]
+
+[[coupled_groups]]
+name = "bagus-suite"
+mods = ["bagus-lib", "huntersreturn"]
+
+[[coupled_groups]]
+name = "almanac-suite"
+mods = ["almanac-lib", "let-me-despawn"]
+
+[[coupled_groups]]
+name = "searchables-suite"
+mods = ["searchables", "controlling"]
+
+[[coupled_groups]]
+name = "jamlib-suite"
+mods = ["jamlib", "rightclickharvest"]
+
+[[coupled_groups]]
+name = "gml-suite"
+mods = ["gml", "eating-animation-forge"]
+
+[[coupled_groups]]
+name = "caelus-suite"
+mods = ["caelus", "elytra-slot"]
 
 [verification]
 java_version = 21
