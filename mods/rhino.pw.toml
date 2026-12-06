@@ -1,13 +1,13 @@
 name = "Rhino"
-filename = "rhino-2100.2.5-build.46.jar"
+filename = "rhino-2101.2.8-build.91.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8b7fafef41bed54ce2744c8ce6e2c6af43429d65"
+hash = "56eab1d464ed0811c64040c64bd047df5cbc3aad"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5589424
+file-id = 8463898
 project-id = 416294
