@@ -1,13 +1,13 @@
-name = "Connectivity[Forge/Fabric]"
-filename = "connectivity-1.21-5.7.jar"
+name = "Connectivity"
+filename = "connectivity-1.21.1-7.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c93b1c52fb990978c2c58a7dcf018f2161f9cf3c"
+hash = "b4900c9a46123e2c7d6bfd653abbced92aab560b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5513995
+file-id = 9008904
 project-id = 470193

@@ -1,13 +1,13 @@
 name = "Guard Villagers"
-filename = "guardvillagers-2.3.0-1.21.jar"
+filename = "guardvillagers-2.4.13-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "15e0fbd0c0800bc6bdf628ba60f92105f087c2f1"
+hash = "62ed676c45f5a00eb872b0109229f66c16f4d9af"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5605256
+file-id = 10049671
 project-id = 360203

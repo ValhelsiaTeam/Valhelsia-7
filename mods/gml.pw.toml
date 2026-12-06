@@ -1,13 +1,13 @@
 name = "GroovyModLoader (GML)"
-filename = "gml-6.0.1.jar"
+filename = "gml-6.0.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "675568b5d96bc260a4a7b312306ca72474418149"
+hash = "29a8153c54b9b03a3b4b42be7d77fe4ac2459720"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5453048
+file-id = 5902913
 project-id = 661517

@@ -1,13 +1,13 @@
 name = "Bagus Lib"
-filename = "bagus_lib-1.21-12.5.0.jar"
+filename = "bagus_lib-1.21.1-13.27.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "7c4376aff5d21e74d483facf7eedf870a7b4b120"
+hash = "878f74e9b95784da5996e470597bc223a6fd5d42"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5604028
+file-id = 8883079
 project-id = 866533

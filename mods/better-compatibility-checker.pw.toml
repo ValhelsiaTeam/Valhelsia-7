@@ -1,13 +1,13 @@
 name = "Better Compatibility Checker"
-filename = "BetterCompatibilityChecker-neoforge-21.0.1+mc1.21.jar"
+filename = "better-compatability-checker-neoforge-21.1.8.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6b43bc148e8fb7d440a1d226e2d7d170237ab15a"
+hash = "186ba3fbacacb0ce93b9c5a5ddca28799c1577cb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5432277
+file-id = 7404415
 project-id = 551894

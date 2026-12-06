@@ -1,13 +1,13 @@
 name = "Embeddium"
-filename = "embeddium-1.0.7+mc1.21.jar"
+filename = "embeddium-1.0.15+mc1.21.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "32121189cd5ed0520b6106576afe5588a756a95d"
+hash = "56063839172a000d079272794bad366f2ad4cbbd"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 5556146
+file-id = 6118392
 project-id = 908741
